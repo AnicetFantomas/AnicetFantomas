@@ -1,5 +1,5 @@
 ### Hi there 👋 I'm Anicet Murhula
-#### Full-Stack Software Engineer · AI Integrations
+#### Full-Stack Software Engineer 
 
 Full-Stack Developer with 5+ years of experience building and shipping web and mobile applications. I work across the full stack — from clean UIs to backend APIs — and I build **production AI features**: RAG pipelines, agentic workflows, and LLM-powered products. I enjoy owning things end-to-end, from architecture to production deployment.
 
