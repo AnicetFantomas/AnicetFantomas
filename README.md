@@ -13,17 +13,6 @@ Full-Stack Developer with 5+ years of experience building and shipping web and m
 ![Dart](https://img.shields.io/badge/-Dart-000?&logo=Dart)
 ![SQL](https://img.shields.io/badge/-SQL-000?&logo=MySQL)
 
-##### AI Engineering
-![OpenAI](https://img.shields.io/badge/-OpenAI-000?&logo=OpenAI)
-![Claude](https://img.shields.io/badge/-Claude%20API-000?&logo=Anthropic)
-![Gemini](https://img.shields.io/badge/-Gemini-000?&logo=GoogleGemini)
-![LangChain](https://img.shields.io/badge/-LangChain-000?&logo=LangChain)
-![LangGraph](https://img.shields.io/badge/-LangGraph-000?&logo=LangChain)
-![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-000?&logo=HuggingFace)
-![pgvector](https://img.shields.io/badge/-pgvector-000?&logo=PostgreSQL)
-![MCP](https://img.shields.io/badge/-MCP-000?&logo=Anthropic)
-
-**Techniques:** RAG · Vector Embeddings & Semantic Search · Tool Calling · AI Agents (LangGraph, AutoGen, CrewAI) · Structured Output (Pydantic/Zod) · Prompt Engineering · LLM Guardrails · Fine-Tuning (PEFT/LoRA) · Quantization
 
 ##### Technologies
 ![React](https://img.shields.io/badge/-React-000?&logo=React)
